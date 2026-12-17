@@ -3,11 +3,30 @@
     {
       "description": "Planes, límites y checkout Stripe. Requerido por el resto de plugins premium.",
       "displayName": "Billing (Stripe)",
+      "frontend": {
+        "entry": "frontend.js",
+        "routes": [],
+        "nav": [],
+        "locales": [
+          "de",
+          "en",
+          "es",
+          "eu",
+          "fr",
+          "it",
+          "ja",
+          "pt",
+          "zh"
+        ],
+        "styles": [
+          "frontend.css"
+        ]
+      },
       "id": "billing-stripe",
       "price": null,
-      "signature": "X6KWGG4fGPmjr4KMtK4zwqfHtmxlEcIL6gP4WTkI5XdPZ8wQkrwOWLvXbaZqfQB4uF+zXrQwS5YapzlWnZtfCg==",
-      "tarballUrl": "https://github.com/levelcast-app/levelcast-plugin-billing-stripe/releases/download/v0.1.2/plugin.tgz",
-      "version": "0.1.2"
+      "signature": "xD3eWfhNhaamrRYkLXSQqnr/jPpD8RIwWd3urPiFPYs8ZxCXGbhQRxyiIKvE9mlmvx3ssrLl5de0LCk4LkBbBA==",
+      "tarballUrl": "https://github.com/levelcast-app/levelcast-plugin-billing-stripe/releases/download/v0.2.0/billing-stripe-0.2.0.tgz",
+      "version": "0.2.0"
     },
     {
       "description": "API keys avanzadas, Fetch API extendida, WS channels y manifiesto MCP. Fachada: /fetch y ApiKeys básicas se quedan en el core.",
