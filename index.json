@@ -46,15 +46,19 @@
           "pt",
           "zh"
         ],
+        "localesRoot": [
+          "api_keys",
+          "ws_channels"
+        ],
         "styles": [
           "frontend.css"
         ]
       },
       "id": "dev-platform",
       "price": null,
-      "signature": "E6gqhXCyWenJmsFFjAxAHR6oE4U5Uppm6R5taNtQvvKenCtFuDdr/f+94mSQIZ4iuQt5n7+W3xAh/87dCwtiCA==",
-      "tarballUrl": "https://github.com/levelcast-app/levelcast-plugin-dev-platform/releases/download/v0.2.1/dev-platform-0.2.1.tgz",
-      "version": "0.2.1"
+      "signature": "hmbGbZqUzlFUyjZR+CRdkfr6LDQmfkCLEUh1Z4SvSfKCU1bEuepIf42dOxq2uY7f+5zbZOW7oyOuQZJRfdH9Cg==",
+      "tarballUrl": "https://github.com/levelcast-app/levelcast-plugin-dev-platform/releases/download/v0.3.0/dev-platform-0.3.0.tgz",
+      "version": "0.3.0"
     },
     {
       "description": "B2B clínica: organizaciones con jerarquía parentId, hospitales (networks legacy), invitaciones con token, consentimiento GDPR, DPA, auditoría y modo familiar. Dueño canónico de /api/v1/organizations, /api/v1/networks y /api/v1/family.",
