@@ -99,9 +99,9 @@
       "frontend": null,
       "id": "ai-reports",
       "price": null,
-      "signature": "c5bY3oc0WbrYIgHkhFV/mE9KUUlWigCDkvS2VKO24MXr4cz6EeDzE/p8nfL/6+3tWJXRQNKr8PFM+3Jmqq0hDQ==",
-      "tarballUrl": "https://github.com/levelcast-app/levelcast-plugin-ai-reports/releases/download/v0.1.0/ai-reports-0.1.0.tgz",
-      "version": "0.1.0"
+      "signature": "pTCV1FdKRgER3fIdtRQA3RY3FuPOE6GXwB99fpy+4nVqLT5O9O1KZQ2okZCNBGEExcTgeZavampi7n57Z/JJDA==",
+      "tarballUrl": "https://github.com/levelcast-app/levelcast-plugin-ai-reports/releases/download/v0.1.1/ai-reports-0.1.1.tgz",
+      "version": "0.1.1"
     },
     {
       "description": "Managed cloud polling (LibreLinkUp/Dexcom/CareLink/Tandem/Medtrum): credenciales cifradas, cola con jitter, egress IPv6/proxies y consola admin.",
