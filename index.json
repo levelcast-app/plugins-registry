@@ -108,9 +108,9 @@
       "displayName": "Cloud Poller",
       "id": "cloud-poller",
       "price": null,
-      "signature": "th1z+mxlrczCVCRNNV6hTakFN7meXq/ZV56UdJJywJL3nZzB3KHNPuXqMaSqzX9e0Iury25yk7uZfm9li+npCw==",
-      "tarballUrl": "https://github.com/levelcast-app/levelcast-plugin-cloud-poller/releases/download/v0.1.0/cloud-poller-0.1.0.tgz",
-      "version": "0.1.0"
+      "signature": "Y/lV9zw/WP891kS0LWdchdeMGzgj/Ibdxw3ezT16YkNTDnsAAruT2IcaFJKZc/UcvS2MGUM47L9n5oIfomA4Bw==",
+      "tarballUrl": "https://github.com/levelcast-app/levelcast-plugin-cloud-poller/releases/download/v0.2.0/cloud-poller-0.2.0.tgz",
+      "version": "0.2.0"
     },
     {
       "description": "Motor de reglas y automatizaciones (webhooks, Telegram). Dueño canónico de la lógica y de /api/v1/rules desde L3/T4.",
