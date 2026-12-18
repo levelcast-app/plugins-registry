@@ -136,9 +136,9 @@
       },
       "id": "rules-engine",
       "price": null,
-      "signature": "dMad7G2us5IrbTuDS8mGUDLhtO9RvsvD4ccBOYjNp0+dhG1fMGg+TXT0aIVs2glIwifM6kxY+NRsq+nPzNt5AA==",
-      "tarballUrl": "https://github.com/levelcast-app/levelcast-plugin-rules-engine/releases/download/v0.2.0/rules-engine-0.2.0.tgz",
-      "version": "0.2.0"
+      "signature": "j65mrNTLj6vBf7un1BL5sjDx6IgXi5plLG7dIwtDrquaNlgOq4/SThMn5RDGuu14Q70h+z0ie0i8A/88bGUgAw==",
+      "tarballUrl": "https://github.com/levelcast-app/levelcast-plugin-rules-engine/releases/download/v0.2.1/rules-engine-0.2.1.tgz",
+      "version": "0.2.1"
     }
   ]
 }
