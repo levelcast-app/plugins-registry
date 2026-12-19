@@ -139,6 +139,16 @@
       "signature": "ZFUVfEKrzRaLp5AUlIUCsqwxFw9vDGfWwP81vw5LRADW7P9aUSpTrv7RSyaec9uyr1/GhSGVbDfyqh32dheJDw==",
       "tarballUrl": "https://github.com/levelcast-app/levelcast-plugin-rules-engine/releases/download/v0.2.2/rules-engine-0.2.2.tgz",
       "version": "0.2.2"
+    },
+    {
+      "description": "Consola de operador de comunicaciones: campanas de email y plantillas, consola admin de notificaciones y broadcast de Ajustes. Backend-only en sombra hasta el cutover.",
+      "displayName": "Comms Console",
+      "frontend": null,
+      "id": "comms-console",
+      "price": null,
+      "signature": "7KV5x2BpoMFoCugg4nqdp3sraABKlK72z7mmwwWCIl2BH/xfCP/QdEekA39RXsnjN5xYuWXOiYRmwdKtZOC3AA==",
+      "tarballUrl": "https://github.com/levelcast-app/levelcast-plugin-comms-console/releases/download/v0.1.0/comms-console-0.1.0.tgz",
+      "version": "0.1.0"
     }
   ]
 }
