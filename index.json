@@ -143,12 +143,25 @@
     {
       "description": "Consola de operador de comunicaciones: campanas de email y plantillas, consola admin de notificaciones y broadcast de Ajustes. Backend-only en sombra hasta el cutover.",
       "displayName": "Comms Console",
-      "frontend": null,
+      "frontend": {
+        "entry": "frontend.js",
+        "routes": [],
+        "nav": [],
+        "locales": [
+          "de",
+          "en",
+          "es",
+          "eu"
+        ],
+        "styles": [
+          "frontend.css"
+        ]
+      },
       "id": "comms-console",
       "price": null,
-      "signature": "R/17KNoXRJbAqJJdRNXtnihxSpnsCxlYRDXkhabkicm5J+zYfCozpCbSNINhY+Xx5WDH+eo5BWGpwjbEJw7mAQ==",
-      "tarballUrl": "https://github.com/levelcast-app/levelcast-plugin-comms-console/releases/download/v0.1.1/comms-console-0.1.1.tgz",
-      "version": "0.1.1"
+      "signature": "8RpjDONtM1sd9ESCNnVRA5FD+qPnU11J8E3LN4WIps38CGnZhd2y26uCprsCiKaKo/lQN6ONek8rBVNyEflYBA==",
+      "tarballUrl": "https://github.com/levelcast-app/levelcast-plugin-comms-console/releases/download/v0.2.0/comms-console-0.2.0.tgz",
+      "version": "0.2.0"
     }
   ]
 }
