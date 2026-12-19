@@ -159,9 +159,9 @@
       },
       "id": "comms-console",
       "price": null,
-      "signature": "Ql9dgb+s1J/Xn3x+dAvyOaX29PeJy0XeUMRBG2fgEky37LDYmicsROeupOAZLJgPabCxmn8WGWioysqoajOcDg==",
-      "tarballUrl": "https://github.com/levelcast-app/levelcast-plugin-comms-console/releases/download/v0.2.3/comms-console-0.2.3.tgz",
-      "version": "0.2.3"
+      "signature": "IFTVyVGhdFwR5o1u4NcojbynVX6v2qVYnxwkORgZnASRphSANhSWouZmh8M7Rlcefg0a6TcKbOKExcqPE/ZxDQ==",
+      "tarballUrl": "https://github.com/levelcast-app/levelcast-plugin-comms-console/releases/download/v0.2.4/comms-console-0.2.4.tgz",
+      "version": "0.2.4"
     }
   ]
 }
