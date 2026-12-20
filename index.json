@@ -136,9 +136,9 @@
       },
       "id": "rules-engine",
       "price": null,
-      "signature": "/31hEFgYEcwOmzLHc0pzT7SN3HM/Ga3Rk5+g9wjw2la/KAj+rrzl85jSah3KlyTczMzGpWY0Ek7QT1UNwnRXCg==",
-      "tarballUrl": "https://github.com/levelcast-app/levelcast-plugin-rules-engine/releases/download/v0.2.7/rules-engine-0.2.7.tgz",
-      "version": "0.2.7"
+      "signature": "NWWBdjn4W5VTwGKrOP5h4C/3wgA9K/soZiP/boQ8uxFRVZt60XXioOOa4l5qoxeIiw8T3l6mdQN+DEpPiVgNAg==",
+      "tarballUrl": "https://github.com/levelcast-app/levelcast-plugin-rules-engine/releases/download/v0.2.8/rules-engine-0.2.8.tgz",
+      "version": "0.2.8"
     },
     {
       "description": "Consola de operador de comunicaciones: campanas de email y plantillas, consola admin de notificaciones y broadcast de Ajustes. Backend-only en sombra hasta el cutover.",
