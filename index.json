@@ -24,9 +24,9 @@
       },
       "id": "billing-stripe",
       "price": null,
-      "signature": "hmrhrxErkw/d+2UW2YK0dXFM3DSdncVzc25np2q85sCsdMrH3vORBJlR7nh5EAfDSYT/x0sqkAZPbt5RwzvICA==",
-      "tarballUrl": "https://github.com/levelcast-app/levelcast-plugin-billing-stripe/releases/download/v0.2.5/billing-stripe-0.2.5.tgz",
-      "version": "0.2.5"
+      "signature": "V1ap2SFzYcOy1KFFdkRVnr8rFlGi4t8/uVFmmt3yXOGV/urvh+j0WzoPkZ6ufHbzpnmTDK22ztNAuKlYhcZYDw==",
+      "tarballUrl": "https://github.com/levelcast-app/levelcast-plugin-billing-stripe/releases/download/v0.2.6/billing-stripe-0.2.6.tgz",
+      "version": "0.2.6"
     },
     {
       "description": "API keys avanzadas, Fetch API extendida, WS channels y manifiesto MCP. Fachada: /fetch y ApiKeys básicas se quedan en el core.",
@@ -89,9 +89,9 @@
       },
       "id": "clinic-suite",
       "price": null,
-      "signature": "9Qd1I4Q9T62Ke35+W1gKQnq8/ClYNAHkM1vB739ePKAyeZLQtpZQJ6RO5+RCGVcmAppmb4D0YlV7sUKiaDZCBw==",
-      "tarballUrl": "https://github.com/levelcast-app/levelcast-plugin-clinic-suite/releases/download/v0.3.4/clinic-suite-0.3.4.tgz",
-      "version": "0.3.4"
+      "signature": "ED14bkn651p/vVf38mihVGBpAIf7R+i+5irZFsjKQTkIe6RFBhPUq6uzZ78hW2x87T0buN1warZYce3iPHqcAQ==",
+      "tarballUrl": "https://github.com/levelcast-app/levelcast-plugin-clinic-suite/releases/download/v0.3.5/clinic-suite-0.3.5.tgz",
+      "version": "0.3.5"
     },
     {
       "description": "Insights Nexus AI (Ollama), informe semanal, alertas de sensor/glucosa, recordatorios y push FCM/WebPush. Dueño canónico desde Fase 3.",
@@ -136,9 +136,9 @@
       },
       "id": "rules-engine",
       "price": null,
-      "signature": "EPp9CrzX4aNwAC+KynY7nbeyPmVyNBCRGzjGdJN+TlQoWzS2DxDpJFDX8zTWKsZY/VrCUpECoS+ZjhdAzLX6Ag==",
-      "tarballUrl": "https://github.com/levelcast-app/levelcast-plugin-rules-engine/releases/download/v0.2.5/rules-engine-0.2.5.tgz",
-      "version": "0.2.5"
+      "signature": "VuCZ9eDo+nDQqsXEDGZOlFXn2G8nsCw91SMTbKCxff2qPKms7GpCzGGY4e3I6YCar5Zs+GcriYdU09bRyqNxAQ==",
+      "tarballUrl": "https://github.com/levelcast-app/levelcast-plugin-rules-engine/releases/download/v0.2.6/rules-engine-0.2.6.tgz",
+      "version": "0.2.6"
     },
     {
       "description": "Consola de operador de comunicaciones: campanas de email y plantillas, consola admin de notificaciones y broadcast de Ajustes. Backend-only en sombra hasta el cutover.",
