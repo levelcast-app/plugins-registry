@@ -89,9 +89,9 @@
       },
       "id": "clinic-suite",
       "price": null,
-      "signature": "Ad7cI9b+USwXEfO9XdysIiEiGjMNcXyWTJZKxrttuevNSP/ZdzH4yktoEK9adZmrYA//lFxuDzjW2AvFr5msDg==",
-      "tarballUrl": "https://github.com/levelcast-app/levelcast-plugin-clinic-suite/releases/download/v0.3.15/clinic-suite-0.3.15.tgz",
-      "version": "0.3.15"
+      "signature": "35BT125CinT990SbOAaJH8yK/1eG2+UM8NrEBmKxkvABL/G9VPr+4bHvNPjIV+kv15C3u1rKWe/DKHqDPcPmBQ==",
+      "tarballUrl": "https://github.com/levelcast-app/levelcast-plugin-clinic-suite/releases/download/v0.3.16/clinic-suite-0.3.16.tgz",
+      "version": "0.3.16"
     },
     {
       "description": "Insights Nexus AI (Ollama), informe semanal, alertas de sensor/glucosa, recordatorios y push FCM/WebPush. Dueño canónico desde Fase 3.",
