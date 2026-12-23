@@ -24,9 +24,9 @@
       },
       "id": "billing-stripe",
       "price": null,
-      "signature": "227yShwmNscK8ExOD1RszXYcPoMLoT0Ey/3kZ1AqeS78SET0wjdu2yLP3I6dk8DwO9tnrHbkvJKx4Y0I6Be7Bg==",
-      "tarballUrl": "https://github.com/levelcast-app/levelcast-plugin-billing-stripe/releases/download/v0.2.8/billing-stripe-0.2.8.tgz",
-      "version": "0.2.8"
+      "signature": "U+snkbj1ecoL6G4Ax/Fh8rlKm6w+Kk6VV8ZLVZYWa5fNgBFXbDgtu6xShk5YmxTj9WwElzn/oMHbIRU0n26HCQ==",
+      "tarballUrl": "https://github.com/levelcast-app/levelcast-plugin-billing-stripe/releases/download/v0.2.10/billing-stripe-0.2.10.tgz",
+      "version": "0.2.10"
     },
     {
       "description": "API keys avanzadas, Fetch API extendida, WS channels y manifiesto MCP. Fachada: /fetch y ApiKeys básicas se quedan en el core.",
